@@ -225,3 +225,25 @@ O Streamlit exibirá o endereço local do dashboard. O dashboard pode ser usado 
 - O assistente envia ao OpenRouter o **contexto agregado** e os **resultados das ferramentas**, não os registros individuais de clientes.
 - Os cálculos são feitos **localmente** e respeitam o filtro de categorias.
 - O projeto **não contém** campos de custo, margem ou vendedor. Perguntas que dependam desses dados não podem ser respondidas com precisão.
+
+## Autoria e contato
+
+**Camila Rodrigues Mota** · Profissional com foco em Análise de Dados, IA e Cloud ·
+
+| | |
+|---|---|
+| LinkedIn | [linkedin.com/in/SEU-USUARIO](https://linkedin.com/in/SEU-USUARIO) |
+| GitHub | [github.com/Camilarmota](https://github.com/Camilarmota) |
+
+### Contexto do projeto
+
+- **Desafio:** Data Pilot - Análise Inteligente de Dados com Agentes de IA
+- **Trilha:** Santander - Dados com Python e IA
+- **Plataforma:** [DIO (Digital Innovation One)](https://www.dio.me)
+- **Data:** 17 de dezembro de 2026
+- **Base de código:** aulas do Expert Guilherme Carvalho, com melhorias próprias
+  (ver [Evoluções implementadas](#evoluções-implementadas))
+
+### Licença
+
+Distribuído sob a licença descrita no arquivo [LICENSE](LICENSE).
