@@ -1,3 +1,3 @@
-from src.app import main
+from src.app import data_chat, main
 
-main()
+data_chat(main())

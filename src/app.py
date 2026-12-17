@@ -2,6 +2,7 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
+from src.llm import LLMError, ask_openrouter
 from src.metrics import (
     average_ticket_value,
     monthly_revenue,
@@ -13,7 +14,7 @@ from src.metrics import (
 def load_data():
     return pd.read_csv("/workspaces/DIO-Data-Pilot-Analise-Inteligente-de-Dados-com-Agentes-de-IA/data_processed/sales_clean.csv", sep=";", decimal=",")
 
-def main():
+def main() -> pd.DataFrame:
     st.set_page_config(
         page_title="DataPilot",
         page_icon=":material/analytics:",
@@ -97,7 +98,10 @@ def main():
             config={"displayModeBar": False, "scrollZoom": False},
         )
 
-def data_chat():
+    return filtered_df
+
+
+def data_chat(df: pd.DataFrame) -> None:
     st.markdown(
         """
         <style>
@@ -122,13 +126,19 @@ def data_chat():
 
         with st.chat_message("assistant", avatar=":material/robot_2:"):
             with st.spinner("Consultando os dados..."):
-                def ask_openrouter(question, arg1):
-                    ...
-
-                answer = ask_openrouter(question, load_data())
-            st.write(answer)
-        messages.append({"role": "assistant", "content": answer, "avatar": ":material/robot_2:"})
+                try:
+                    answer = ask_openrouter(question, df, messages[:-1])
+                except LLMError as error:
+                    st.error(str(error))
+                else:
+                    st.write(answer)
+                    messages.append(
+                        {
+                            "role": "assistant",
+                            "content": answer,
+                            "avatar": ":material/robot_2:",
+                        }
+                    )
 
 if __name__ == "__main__":
-    main()
-    data_chat()
+    data_chat(main())

@@ -15,7 +15,7 @@ def products_sold(df: pd.DataFrame) -> int:
     return int(completed_orders(df)["quantidade"].sum())
 
 def unique_clients(df: pd.DataFrame) -> int:
-    return completed_orders(df)["client_id"].nunique()
+    return completed_orders(df)["cliente_id"].nunique()
 
 def average_ticket_value(df: pd.DataFrame) -> Decimal:
     orders = total_orders(df)
