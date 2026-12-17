@@ -231,7 +231,7 @@ O Streamlit exibirá o endereço local do dashboard. O dashboard pode ser usado 
 **Camila Rodrigues Mota** · Profissional com foco em Análise de Dados, IA e Cloud ·
 
 | | |
-|---|---|
+|---|
 | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Camila%20-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/camila-rodrigues-mota/) |
 | [![GitHub](https://img.shields.io/badge/GitHub-Camila-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Camilarmota) |
 
