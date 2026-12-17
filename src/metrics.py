@@ -22,3 +22,8 @@ def average_ticket_value(df: pd.DataFrame) -> Decimal:
     if orders == 0:
         return Decimal(0)
     return total_revenue(df) / orders
+
+def monthly_revenue(df: pd.DataFrame) -> pd.DataFrame:
+    validos = completed_orders(df).dropna(subset=["data"]).copy()
+    validos["mes"] = pd.to_datetime(validos["data"]).dt.to_period("M").dt.to_timestamp()
+    return validos.groupby("mes", as_index=False)["receita"].sum()
