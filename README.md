@@ -40,7 +40,7 @@ O assistente conversa em português e pode consultar indicadores e executar cál
 
 ## Captura do projeto
 
-![Captura do dashboard DataPilot](screenshots/streamlit.jpg)
+![Captura do dashboard DataPilot](screenshots/streamlit1.jpg)
 
 > A imagem acima é a captura atualmente incluída no repositório. O diretório [`screenshots/`](screenshots/) é o local para adicionar capturas atualizadas do dashboard e do chat.
 
