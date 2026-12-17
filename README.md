@@ -1,6 +1,6 @@
 # DataPilot — Análise Inteligente de Vendas
 
-![Python](https://img.shields.io/badge/Python-3.13.14%2B-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.14%2B-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-ETL-150458?logo=pandas&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-Gráficos-3F4F75?logo=plotly&logoColor=white)
