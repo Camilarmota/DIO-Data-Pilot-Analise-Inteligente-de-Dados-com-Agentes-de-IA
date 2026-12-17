@@ -6,7 +6,7 @@
 ![Plotly](https://img.shields.io/badge/Plotly-Gráficos-3F4F75?logo=plotly&logoColor=white)
 ![OpenRouter](https://img.shields.io/badge/OpenRouter-Assistente%20de%20IA-6467F2)
 
-Projeto desenvolvido para o desafio **DIO | Santander — Análise de Dados e IA**.
+Projeto desenvolvido para o desafio final **DIO | Santander — Análise de Dados e IA**.
 
 O DataPilot combina um **dashboard interativo de vendas** com um **assistente de IA** que responde perguntas em português sobre os dados. O princípio do projeto é simples: **o Python calcula e a IA explica**.
 
