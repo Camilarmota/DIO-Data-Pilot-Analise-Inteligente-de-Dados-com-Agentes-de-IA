@@ -5,6 +5,7 @@ description = "Análise Inteligente de Dados com Agentes de IA"
 readme = "README.md"
 requires-python = ">=3.13.14"
 dependencies = [
+    "httpx>=0.28.1",
     "openrouter>=1.0.3",
     "pandas>=3.0.3",
     "pandas-stubs>=3.0.3.260530",

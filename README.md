@@ -11,3 +11,5 @@ OPENROUTER_MODEL=openrouter/auto
 ```
 
 Inicie com `streamlit run main.py`. O chat considera os filtros do dashboard e envia ao OpenRouter apenas indicadores agregados, não os registros individuais de clientes.
+
+Para consultas sobre o produto ou a categoria mais vendidos em um mês, o assistente executa um cálculo local considerando apenas pedidos concluídos.
