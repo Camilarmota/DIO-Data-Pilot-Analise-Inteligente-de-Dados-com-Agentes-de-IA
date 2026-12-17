@@ -72,6 +72,21 @@ O projeto trabalha com arquivos CSV:
 | `data/sales.csv` | Dados de origem, usados pelo processo de ETL |
 | `data_processed/sales_clean.csv` | Dados preparados, carregados pelo dashboard e pelo chat |
 
+### Origem dos dados
+
+O `data/sales.csv` é um **conjunto de dados sintético (fictício)**. Ele foi
+gerado com apoio do Claude (Anthropic), a partir da estrutura de colunas
+exibida no desafio, porque o CSV original do Expert não estava disponível.
+
+- **Tamanho:** 300 pedidos, 10 colunas, referentes ao ano de 2025.
+- **Sujeiras inseridas de propósito**, para exercitar a etapa de limpeza:
+  6 datas inválidas (`data-invalida`) e 55 valores de `status` com
+  capitalização diferente (`CONCLUIDO`, `Concluido`, `concluido`).
+- **Reprodutível:** gerado com sorteio fixo (`seed=42`).
+
+Por serem dados fictícios, os resultados (como o produto mais vendido em
+um mês) não representam uma operação real.
+
 O script `src/preprocess.py` lê o CSV de origem e realiza as seguintes etapas:
 
 1. Trata as datas.
