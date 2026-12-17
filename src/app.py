@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import pandas as pd
 import plotly.express as px
 import streamlit as st
@@ -12,9 +14,12 @@ from src.metrics import (
     total_revenue,
 )
 
+DATA_FILE = Path(__file__).resolve().parents[1] / "data_processed" / "sales_clean.csv"
+
+
 @st.cache_data
-def load_data():
-    return pd.read_csv("/workspaces/DIO-Data-Pilot-Analise-Inteligente-de-Dados-com-Agentes-de-IA/data_processed/sales_clean.csv", sep=";", decimal=",")
+def load_data() -> pd.DataFrame:
+    return pd.read_csv(DATA_FILE, sep=";", decimal=",")
 
 def main() -> pd.DataFrame:
     st.set_page_config(
