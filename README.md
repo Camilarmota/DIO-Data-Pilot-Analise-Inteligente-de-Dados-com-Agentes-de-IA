@@ -8,7 +8,7 @@
 
 Projeto desenvolvido para o desafio **DIO | Santander — Análise de Dados e IA**.
 
-O DataPilot combina um **dashboard interativo de vendas** com um **assistente de IA** que responde perguntas em português sobre os dados. O princípio do projeto é simples: **o Python calcula e a IA explica**. Os números vêm sempre do código, e não do modelo.
+O DataPilot combina um **dashboard interativo de vendas** com um **assistente de IA** que responde perguntas em português sobre os dados. O princípio do projeto é simples: **o Python calcula e a IA explica**.
 
 ## Sumário
 
