@@ -122,6 +122,9 @@ def data_chat():
 
         with st.chat_message("assistant", avatar=":material/robot_2:"):
             with st.spinner("Consultando os dados..."):
+                def ask_openrouter(question, arg1):
+                    ...
+
                 answer = ask_openrouter(question, load_data())
             st.write(answer)
-        messages.append({"role"}: "assistant", "content": answer, "avatar": ":material/robot_2:" )
+        messages.append({"role": "assistant", "content": answer, "avatar": ":material/robot_2:"})
