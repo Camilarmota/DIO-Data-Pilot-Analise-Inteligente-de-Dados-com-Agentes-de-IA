@@ -169,8 +169,8 @@ Também foram adicionadas:
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/Camilarmota/DIO-Data-Pilot-Analise-Inteligente-de-Dados-com-Agentes-de-IA.git
-cd DIO-Data-Pilot-Analise-Inteligente-de-Dados-com-Agentes-de-IA
+git clone https://github.com/Camilarmota/DataPilot.git
+cd DataPilot
 ```
 
 ### 2. Criar o ambiente virtual e instalar as dependências
