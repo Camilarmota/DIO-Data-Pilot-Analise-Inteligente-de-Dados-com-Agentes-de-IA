@@ -11,7 +11,7 @@ from src.metrics import (
 
 @st.cache_data
 def load_data():
-    return pd.read_csv("data_processed/sales_clean.csv", sep=";", decimal=",")
+    return pd.read_csv("/workspaces/DIO-Data-Pilot-Analise-Inteligente-de-Dados-com-Agentes-de-IA/data_processed/sales_clean.csv", sep=";", decimal=",")
 
 def main():
     st.set_page_config(
