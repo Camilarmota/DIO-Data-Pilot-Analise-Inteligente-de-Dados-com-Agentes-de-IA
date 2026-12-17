@@ -4,8 +4,10 @@ import streamlit as st
 
 from src.llm import LLMError, ask_openrouter
 from src.metrics import (
+    average_revenue_per_client,
     average_ticket_value,
     monthly_revenue,
+    top_cities_by_revenue,
     total_orders,
     total_revenue,
 )
@@ -51,7 +53,7 @@ def main() -> pd.DataFrame:
         ":violet-badge[:material/paid: Receita total]",
         f"R$ {total_revenue(filtered_df):,.2f}",
         border=True,
-        height=280,
+        height=300,
         chart_data=data["receita"],
         chart_type="area",
         delta_color="violet",
@@ -61,13 +63,19 @@ def main() -> pd.DataFrame:
             ":blue-badge[:material/receipt_long: Pedidos]",
             total_orders(filtered_df),
             border=True,
-            height=132,
+            height=88,
         )
         st.metric(
             ":green-badge[:material/analytics: Ticket médio]",
             f"R$ {average_ticket_value(filtered_df):,.2f}",
             border=True,
-            height=132,
+            height=88,
+        )
+        st.metric(
+            ":violet-badge[:material/group: Receita média por cliente]",
+            f"R$ {average_revenue_per_client(filtered_df):,.2f}",
+            border=True,
+            height=88,
         )
 
     st.space("small")
@@ -97,6 +105,38 @@ def main() -> pd.DataFrame:
             width="stretch",
             config={"displayModeBar": False, "scrollZoom": False},
         )
+
+    city_data = top_cities_by_revenue(filtered_df)
+    with st.container(border=True):
+        with st.container(horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
+            st.subheader(":material/location_city: Cinco cidades com maior receita")
+            st.badge("Top 5", color="violet")
+        if city_data.empty:
+            st.info("Não há vendas concluídas para exibir por cidade.")
+        else:
+            city_fig = px.bar(
+                city_data,
+                x="receita",
+                y="cidade",
+                orientation="h",
+            )
+            city_fig.update_traces(
+                marker={"color": "#cba6f7"},
+                hovertemplate="%{y}<br>Receita: R$ %{x:,.2f}<extra></extra>",
+            )
+            city_fig.update_layout(
+                height=340,
+                margin={"l": 20, "r": 20, "t": 20, "b": 16},
+                xaxis_title=None,
+                yaxis_title=None,
+            )
+            city_fig.update_xaxes(tickprefix="R$ ", tickformat="~s")
+            city_fig.update_yaxes(autorange="reversed")
+            st.plotly_chart(
+                city_fig,
+                width="stretch",
+                config={"displayModeBar": False, "scrollZoom": False},
+            )
 
     return filtered_df
 
