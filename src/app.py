@@ -128,3 +128,7 @@ def data_chat():
                 answer = ask_openrouter(question, load_data())
             st.write(answer)
         messages.append({"role": "assistant", "content": answer, "avatar": ":material/robot_2:"})
+
+if __name__ == "__main__":
+    main()
+    data_chat()
