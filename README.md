@@ -232,8 +232,8 @@ O Streamlit exibirá o endereço local do dashboard. O dashboard pode ser usado 
 
 | | |
 |---|---|
-| LinkedIn | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Camila%20Rodrigues-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO) |
-| GitHub | [![GitHub](https://img.shields.io/badge/GitHub-Camilarmota-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Camilarmota) |
+| [![LinkedIn](https://img.shields.io/badge/LinkedIn-Camila%20-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/camila-rodrigues-mota/) |
+| [![GitHub](https://img.shields.io/badge/GitHub-Camilarmota-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Camilarmota) |
 
 ### Contexto do projeto
 
